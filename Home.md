@@ -17,9 +17,10 @@ cd client && npm start
 ```
 If client doesn't start, try the following before starting
 
+```
 rm -rf node_modules/
 rm package-lock.json
-
+```
 ## Overview
 1. Express server listens on port: 5000, connects to database on mongodb://localhost/payments
 2. Pay page is served on port 3000 and proxies request server on 'http://localhost:5000/' - main/entry point: `client/src/setupProxy.js` + `package.json`
