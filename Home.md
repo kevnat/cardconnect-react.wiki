@@ -20,6 +20,7 @@ If client doesn't start, try the following before starting
 ```
 rm -rf node_modules/
 rm package-lock.json
+npm install
 ```
 ## Overview
 1. Express server listens on port: 5000, connects to database on mongodb://localhost/payments
