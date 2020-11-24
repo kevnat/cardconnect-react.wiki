@@ -13,7 +13,12 @@ Express server requires Mongoose for database writes.
 npm install
 cd server && npm start 
 cd client && npm start
+
 ```
+If client doesn't start, try the following before starting
+
+rm -rf node_modules/
+rm package-lock.json
 
 ## Overview
 1. Express server listens on port: 5000, connects to database on mongodb://localhost/payments
